@@ -1,0 +1,17 @@
+node_modules
+.git
+.expo
+dist
+.metro-cache
+android
+ios
+*.log
+*.map
+yarn-error.log
+fix_medicines.js
+fix_medicines_layout.js
+fix_newlines.js
+fix_tags.js
+patch_medicines.js
+migrate-theme.js
+apply-denta.js
