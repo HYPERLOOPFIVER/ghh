@@ -1,0 +1,16 @@
+# Allow all search engines
+User-agent: *
+Allow: /
+
+# Disallow admin and private pages
+Disallow: /api/
+Disallow: /doctor/dashboard
+Disallow: /patient/home
+
+# Allow public pages
+Allow: /
+Allow: /auth/
+Allow: /instabooking/
+
+# Sitemap
+Sitemap: https://zeyphrahealth.com/sitemap.xml
